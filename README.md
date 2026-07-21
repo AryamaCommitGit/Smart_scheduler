@@ -2,8 +2,6 @@
 Final year Project build with SARVAM_AI
 
 
-# Smart Scheduler
-
 ## Overview
 
 Smart Scheduler is an AI-assisted task scheduling application that helps users organize their daily activities efficiently. It generates optimized schedules based on task priority, deadlines, and available time, enabling users to improve productivity and manage their workload effectively.
@@ -122,4 +120,4 @@ This project is licensed under the MIT License.
 
 ## Author
 
-**Nikhil Mishra**
+**Aryama Gupta**
